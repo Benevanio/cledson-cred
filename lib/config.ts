@@ -11,13 +11,6 @@ export const config = {
   // Troque pela URL real quando o site tiver domínio próprio.
   siteUrl: "https://cledsoncred.com.br",
 
-  simulador: {
-    valorMinimo: 200,
-    valorMaximo: 20000,
-    valorInicial: 2000,
-    parcelasOpcoes: [1, 2, 3, 4, 5, 6, 8, 10, 12],
-    parcelasInicial: 6,
-  },
 } as const;
 
 export function linkWhatsApp(mensagem: string): string {

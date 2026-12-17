@@ -238,7 +238,7 @@ a { color: var(--verde-escuro); }
 .passo h3, .vantagem h3 { color: var(--azul); font-size: 1.12rem; }
 .passo p, .vantagem p { color: var(--texto-suave); margin: 0; }
 
-.secao--simulador {
+.secao--cta {
   background: var(--branco);
   border: 1px solid #dce7dd;
   border-radius: 28px;
@@ -248,81 +248,6 @@ a { color: var(--verde-escuro); }
   max-width: 760px;
 }
 
-.simulador { display: grid; gap: 24px; }
-.simulador__campo label, .simulador__rotulo {
-  display: block;
-  font-weight: 800;
-  color: var(--azul);
-  margin-bottom: 10px;
-}
-.simulador__valor {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  border: 2px solid #cbd5e1;
-  border-radius: 14px;
-  padding: 10px 16px;
-  margin-bottom: 14px;
-}
-.simulador__valor span { font-weight: 800; color: var(--texto-suave); }
-.simulador__valor input {
-  border: none;
-  outline: none;
-  font-size: 1.5rem;
-  font-weight: 900;
-  color: var(--azul);
-  width: 100%;
-  background: transparent;
-}
-.simulador input[type="range"] {
-  width: 100%;
-  accent-color: var(--verde);
-  height: 32px;
-}
-.simulador__limites {
-  display: flex;
-  justify-content: space-between;
-  color: var(--texto-suave);
-  font-size: 0.85rem;
-}
-.simulador__parcelas {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.simulador__parcelas button {
-  min-width: 58px;
-  min-height: 48px;
-  padding: 8px 12px;
-  border-radius: 12px;
-  border: 2px solid #cbd5e1;
-  background: var(--branco);
-  font-weight: 800;
-  font-size: 1rem;
-  color: var(--azul);
-  cursor: pointer;
-}
-.simulador__parcelas button.ativo {
-  background: var(--verde);
-  border-color: var(--verde);
-  color: var(--branco);
-}
-.simulador__resultado {
-  background: #ecfdf5;
-  border: 1px solid #a7f3c7;
-  border-radius: 18px;
-  padding: 20px;
-  text-align: center;
-}
-.simulador__resultado p { margin: 0 0 6px; font-size: 1.1rem; }
-.simulador__resultado strong { color: var(--verde-escuro); font-size: 1.35rem; }
-.simulador__total { color: var(--texto-suave); }
-.simulador__aviso {
-  font-size: 0.85rem !important;
-  color: var(--texto-suave);
-  margin-top: 12px !important;
-}
-.simulador .btn--grande { width: 100%; }
 
 .faq { display: grid; gap: 12px; max-width: 760px; margin: 0 auto; }
 .faq details {

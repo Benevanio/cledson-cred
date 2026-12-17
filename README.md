@@ -24,19 +24,17 @@ Tudo fica em **`lib/config.ts`**:
 - `instagram` / `instagramUrl` — Instagram
 - `siteUrl` — URL final do site (trocar quando tiver domínio próprio)
 
-> O simulador não mostra taxa: o cliente escolhe valor e parcelas e recebe as condições do Cledson no WhatsApp.
 
 ## Estrutura
 
 ```
 app/
   layout.tsx    metadata/SEO, JSON-LD, lang pt-BR
-  page.tsx      hero, como funciona, simulador, vantagens, FAQ, CTA, rodapé
+  page.tsx      hero, como funciona, vantagens, FAQ, CTA, rodapé
   globals.css   identidade verde + azul-marinho do panfleto
   sitemap.ts    sitemap.xml automático
   robots.ts     robots.txt automático
 components/
-  Simulador.tsx simulador interativo (valor, parcelas, botão pro WhatsApp)
 lib/
   config.ts     telefone, Instagram, local de atendimento e textos-base
 ```

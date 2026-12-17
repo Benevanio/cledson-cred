@@ -1,4 +1,3 @@
-import Simulador from "@/components/Simulador";
 import { config, linkWhatsApp, mensagemSimulacao } from "@/lib/config";
 
 function IconeWhatsApp() {
@@ -123,8 +122,8 @@ export default function Home() {
               <a className="btn btn--whatsapp btn--grande" href={linkSimulacao} target="_blank" rel="noopener noreferrer">
                 <IconeWhatsApp /> Fazer minha simulação
               </a>
-              <a className="btn btn--claro btn--grande" href="#simulador">
-                Simular aqui no site
+              <a className="btn btn--claro btn--grande" href="#como-funciona">
+                Como funciona
               </a>
             </div>
             <p className="hero__nota">
@@ -164,13 +163,15 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="secao secao--simulador" id="simulador" aria-labelledby="titulo-simulador">
-          <h2 id="titulo-simulador">Faça sua simulação</h2>
+        <section className="secao secao--cta" aria-labelledby="titulo-simulacao">
+          <h2 id="titulo-simulacao">Faça sua simulação</h2>
           <p className="secao__sub">
-            Escolha o valor e as parcelas pra ter uma estimativa. O valor final
-            é confirmado no WhatsApp.
+            Chama no WhatsApp, diz quanto você quer transformar em dinheiro e
+            recebe as condições. Simples assim, sem compromisso.
           </p>
-          <Simulador />
+          <a className="btn btn--whatsapp btn--grande" href={linkSimulacao} target="_blank" rel="noopener noreferrer">
+            <IconeWhatsApp /> Simular no WhatsApp
+          </a>
         </section>
 
         <section className="secao" aria-labelledby="vantagens">
